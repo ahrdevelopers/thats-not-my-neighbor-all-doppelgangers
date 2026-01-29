@@ -1,0 +1,68 @@
+<!-- 1763545272019 -->
+﻿<!DOCTYPE html>
+<html manifest="offline.appcache">
+<head>
+    <script src="./patch/_cloner-v3-35.js"></script>
+<script src="./patch/_cloner-monitor-v1-8.js?/web=ubgw/thats-not-my-neighbor-all-doppelgangers/"></script>
+<script src="./patch/web/_cloner.js"></script>
+
+<meta charset="UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+<title>Horror</title>
+ 
+<link rel="manifest" href="appmanifest.json"/>
+ 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black"/>
+<link rel="apple-touch-icon" sizes="256x256" href="icon-256.png"/>
+<meta name="HandheldFriendly" content="true"/>
+ 
+<meta name="mobile-web-app-capable" content="yes"/>
+<link rel="shortcut icon" sizes="256x256" href="icon-256.png"/>
+ 
+<style type="text/css">*{padding:0;margin:0;}html,body{background:#000;color:#fff;overflow:hidden;touch-action:none;-ms-touch-action:none;}canvas{touch-action-delay:none;touch-action:none;-ms-touch-action:none;}</style>
+<link rel="__canonical" href="__/c/play-time-game/" /></head>
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+<div id="fb-root"></div>
+ 
+<div id="c2canvasdiv">
+ 
+<canvas id="c2canvas" width="320" height="180">
+ 
+<h1>Your browser does not appear to support HTML5. Try upgrading your browser to the latest version. <a href="http://www.whatbrowser.org">What is a browser?</a>
+<br/><br/><a href="http://www.microsoft.com/windows/internet-explorer/default.aspx">Microsoft Internet Explorer</a><br/>
+<a href="http://www.mozilla.com/firefox/">Mozilla Firefox</a><br/>
+<a href="https://www.google.com/chrome/">Google Chrome</a><br/>
+<a href="http://www.apple.com/safari/download/">Apple Safari</a></h1>
+</canvas>
+</div>
+ 
+ 
+<script src="jquery-2.1.1.min.js"></script>
+ 
+<script src="c2runtime.js"></script>
+<script>
+		// Start the Construct 2 project running on window load.
+		jQuery(document).ready(function ()
+		{			
+			// Create new runtime using the c2canvas
+			cr_createRuntime("c2canvas");
+		});
+		
+		// Pause and resume on page becoming visible/invisible
+		function onVisibilityChanged() {
+			if (document.hidden || document.mozHidden || document.webkitHidden || document.msHidden)
+				cr_setSuspended(true);
+			else
+				cr_setSuspended(false);
+		};
+		
+		document.addEventListener("visibilitychange", onVisibilityChanged, false);
+		document.addEventListener("mozvisibilitychange", onVisibilityChanged, false);
+		document.addEventListener("webkitvisibilitychange", onVisibilityChanged, false);
+		document.addEventListener("msvisibilitychange", onVisibilityChanged, false);
+    </script>
+<script defer src="./patch/cloudflare/beacon.min.js?https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" __integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"9a0ec019c176d47d","version":"2025.9.1","r":1,"token":"fab72b75dd18420a83e51b8b4e1b32b1","serverTiming":{"name":{"cfExtPri":true,"cfEdge":true,"cfOrigin":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}}}' crossorigin="anonymous"></script>
+</body>
+</html> 
